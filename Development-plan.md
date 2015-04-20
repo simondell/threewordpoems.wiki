@@ -4,9 +4,10 @@ In an attempt to structure the development process without having a SCRUM team o
   1. adding a poem - text, picture, maximised/minimised
   2. editing a poem
 2. searching poems
-3. logging in  (account types, log-in with 3rd party authentication etc)
-4. poets' poem and account management
-5. admin features
+3. about page
+4. logging in  (account types, log-in with 3rd party authentication etc)
+5. poets' poem and account management
+6. admin features
 
 Contemporary web development best-practice should have me weaving responsive design through all of these. My main focus for the project is to learn enough Rails & dev-ops to launch a product on my own. As a professional front-end developer, I do get frustrated when projects treat responsive design as an afterthought, or don't follow "mobile-first". I know I can work that way. I am choosing to not work that way, to focus on the things I don't know. However, I feel I need to justify this position to myself. The learning target is the justification. 
 
