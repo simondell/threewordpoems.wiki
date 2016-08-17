@@ -18,6 +18,7 @@ The Tutorial recommends Fog for hooking up to AWS. This caused errors I wasn't s
 
 ## Change two: adding markdown
 
-Some of the static_pages would be nicer to edit if they were in markdown - significantly the StyleGuide. This [Q&A on Stack Overflow][markdown], by Jacob, gave me the answer.
+Some of the static_pages would be nicer to edit if they were in markdown - significantly the StyleGuide. This [Q&A on Stack Overflow][markdown], by @Jacob, gave me the answer. I also followed @elsurudo's recommendation for using [Redcarpet][red] because it has support for Github Flavoured Markdown. 
 
 [markdown]: http://stackoverflow.com/questions/4163560/how-can-i-automatically-render-partials-using-markdown-in-rails-3/10131299#10131299
+[red]: https://rubygems.org/gems/redcarpet/versions/3.3.4
